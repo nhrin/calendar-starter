@@ -42,7 +42,7 @@ Manage your events easily: create, edit, view, and delete them right from the ca
 
 ```bash
 git clone 
-cd calendar-app
+cd calendar-starter
 Build and start the services:
 
 bash
