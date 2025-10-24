@@ -1,0 +1,19 @@
+/target/
+/*.iml
+/.classpath
+/.project
+/.settings/
+/out/
+/bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+/.mvn/wrapper/maven-wrapper.jar
+/.mvn/wrapper/maven-wrapper.properties
+/logs/
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
